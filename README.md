@@ -17,6 +17,8 @@ Article(url, title, source, published_at, text)
 
 No tokens, destinations, databases, personal channels, or private feed lists are included. Configure providers through environment variables or a local ignored file.
 
+See [ARCHITECTURE.md](ARCHITECTURE.md) for the full pipeline, contracts, deployment shape, and failure controls.
+
 ## Safety defaults
 
 - Dry-run delivery is the default.
